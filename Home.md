@@ -1,2 +1,7 @@
 Youiao is the project of Pull-to-refresh and SearchView Change with hover.
 Implement this effect by sliding the monitor control.
+You can look screenshot
+***
+
+![screenshot.gif](https://github.com/hueyra/youiao/blob/master/screenshot.gif)
+
